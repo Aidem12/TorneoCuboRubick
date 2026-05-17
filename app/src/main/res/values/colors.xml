@@ -2,25 +2,37 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+
+    <!-- Rubik's Cube Palette -->
+    <color name="rubik_blue">#0046ad</color>
+    <color name="rubik_red">#b71234</color>
+    <color name="rubik_green">#009b48</color>
+    <color name="rubik_orange">#ff5800</color>
+    <color name="rubik_yellow">#ffd500</color>
+    <color name="rubik_white">#ffffff</color>
+
+    <!-- UI Palette - Dark theme background / Light theme text -->
+    <color name="bg_dark">#121212</color>
+    <color name="surface_dark">#1e1e1e</color>
     
-    <!-- From CSS -->
-    <color name="ruby_red">#e63946</color>
-    <color name="dark_blue_1">#1a1a2e</color>
-    <color name="dark_blue_2">#16213e</color>
-    <color name="dark_grey">#333333</color>
+    <!-- Unified Legible Text Colors -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#424242</color>
+    <color name="dark_grey">#212121</color>
+    <color name="medium_grey">#424242</color>
     
-    <!-- Navbar Gradients -->
-    <color name="nav_red">#941909</color>
-    <color name="nav_yellow">#fae20b</color>
-    <color name="nav_green">#0d9e2d</color>
-    <color name="nav_blue">#0978a3</color>
-    
-    <color name="active_yellow">#ffd93d</color>
-    <color name="teal_green">#2a9d8f</color>
-    <color name="orange_accent">#f4a261</color>
-    <color name="dark_teal">#264653</color>
-    <color name="medium_grey">#666666</color>
-    <color name="light_background_1">#f8f9fa</color>
-    <color name="light_background_2">#e9ecef</color>
-    <color name="light_grey">#cccccc</color>
+    <!-- Legacy compatibility / Fixed contrast -->
+    <color name="ruby_red">#b71234</color>
+    <color name="dark_blue_1">#121212</color>
+    <color name="dark_blue_2">#000000</color>
+    <color name="teal_green">#007E33</color> <!-- Darker green for better contrast on white -->
+    <color name="dark_teal">#212121</color>
+    <color name="orange_accent">#E65100</color> <!-- Darker orange -->
+    <color name="nav_red">#b71234</color>
+    <color name="nav_yellow">#ffd500</color>
+    <color name="nav_blue">#0046ad</color>
+    <color name="active_yellow">#ffd500</color>
+    <color name="light_background_1">#ffffff</color>
+    <color name="light_background_2">#f8f9fa</color>
+    <color name="light_grey">#bdbdbd</color>
 </resources>
