@@ -32,32 +32,28 @@
             android:layout_height="wrap_content"
             android:text="• Cada competidor tiene 15 segundos de inspección antes de comenzar."
             android:textColor="@color/dark_grey"
-            android:padding="10dp"
-            android:background="@drawable/list_item_divider" />
+            android:padding="10dp" />
 
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="• El tiempo máximo permitido es de 10 minutos por intento."
             android:textColor="@color/dark_grey"
-            android:padding="10dp"
-            android:background="@drawable/list_item_divider" />
+            android:padding="10dp" />
 
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="• Se realizarán 5 intentos, descartando el mejor y el peor tiempo."
             android:textColor="@color/dark_grey"
-            android:padding="10dp"
-            android:background="@drawable/list_item_divider" />
+            android:padding="10dp" />
 
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="• Cualquier trampa resultará en descalificación inmediata."
             android:textColor="@color/dark_grey"
-            android:padding="10dp"
-            android:background="@drawable/list_item_divider" />
+            android:padding="10dp" />
 
         <TextView
             android:layout_width="match_parent"

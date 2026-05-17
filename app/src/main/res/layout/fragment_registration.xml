@@ -18,6 +18,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="REGISTRO"
+            android:textColor="@color/black"
             style="@style/SectionTitleStyle" />
 
         <TextView
@@ -39,6 +40,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:hint="Ingresa tu nombre"
+                android:textColor="@color/black"
                 android:inputType="textPersonName" />
 
         </com.google.android.material.textfield.TextInputLayout>
@@ -62,6 +64,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:hint="usuario@correo.com"
+                android:textColor="@color/black"
                 android:inputType="textEmailAddress" />
 
         </com.google.android.material.textfield.TextInputLayout>
@@ -86,7 +89,9 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="Registrarse"
-            style="@style/PrimaryButtonStyle" />
+            app:backgroundTint="@color/rubik_blue"
+            android:backgroundTint="@color/rubik_blue"
+            style="@style/Widget.MaterialComponents.Button" />
 
     </LinearLayout>
 

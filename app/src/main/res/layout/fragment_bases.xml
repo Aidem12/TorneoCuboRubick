@@ -32,32 +32,28 @@
             android:layout_height="wrap_content"
             android:text="• El torneo está abierto para todas las edades."
             android:textColor="@color/dark_grey"
-            android:padding="10dp"
-            android:background="@drawable/list_item_divider" />
+            android:padding="10dp" />
 
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="• Cada participante debe traer su propio cubo Rubik."
             android:textColor="@color/dark_grey"
-            android:padding="10dp"
-            android:background="@drawable/list_item_divider" />
+            android:padding="10dp" />
 
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="• Los cubos deben cumplir con las especificaciones oficiales de la WCA."
             android:textColor="@color/dark_grey"
-            android:padding="10dp"
-            android:background="@drawable/list_item_divider" />
+            android:padding="10dp" />
 
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="• El registro debe realizarse antes del día del evento."
             android:textColor="@color/dark_grey"
-            android:padding="10dp"
-            android:background="@drawable/list_item_divider" />
+            android:padding="10dp" />
 
         <TextView
             android:layout_width="match_parent"
