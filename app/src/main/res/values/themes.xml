@@ -1,0 +1,72 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Tema base de la aplicación -->
+    <style name="Base.Theme.TorneoCubo" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:statusBarColor">@color/dark_blue_1</item>
+        <item name="android:windowBackground">@drawable/gradient_background</item>
+        <item name="colorPrimary">@color/nav_red</item>
+        <item name="colorSecondary">@color/orange_accent</item>
+    </style>
+
+    <style name="Theme.TorneoCubo" parent="Base.Theme.TorneoCubo" />
+
+    <!-- Estilo para la barra de herramientas (Navbar) -->
+    <style name="ToolbarStyle" parent="Widget.MaterialComponents.Toolbar.Primary">
+        <item name="android:background">@drawable/navbar_gradient_background</item>
+        <item name="titleTextColor">@color/white</item>
+    </style>
+
+    <!-- Estilo para el título de bienvenida -->
+    <style name="WelcomeTitleStyle">
+        <item name="android:textSize">26sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/ruby_red</item>
+        <item name="android:gravity">center</item>
+    </style>
+
+    <!-- Estilo para los títulos de sección -->
+    <style name="SectionTitleStyle">
+        <item name="android:textSize">24sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/teal_green</item>
+        <item name="android:gravity">center</item>
+        <item name="android:paddingBottom">10dp</item>
+    </style>
+
+    <!-- Estilo para las tarjetas de reseñas -->
+    <style name="CardStyle" parent="Widget.MaterialComponents.CardView">
+        <item name="cardBackgroundColor">@color/light_background_1</item>
+        <item name="cardCornerRadius">12dp</item>
+        <item name="cardElevation">4dp</item>
+    </style>
+
+    <!-- Estilo para el texto de la reseña -->
+    <style name="ReviewTextStyle">
+        <item name="android:textColor">@color/dark_grey</item>
+        <item name="android:textStyle">italic</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+
+    <!-- Estilo para el nombre del autor de la reseña -->
+    <style name="ReviewerNameStyle">
+        <item name="android:textColor">@color/ruby_red</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+
+    <!-- Estilo para etiquetas de formulario -->
+    <style name="FormLabelStyle">
+        <item name="android:textColor">@color/dark_teal</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+
+    <!-- Estilo para el botón principal con degradado -->
+    <style name="PrimaryButtonStyle" parent="Widget.MaterialComponents.Button">
+        <item name="android:backgroundTint">@android:color/transparent</item>
+        <item name="android:background">@drawable/button_gradient_background</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="cornerRadius">25dp</item>
+    </style>
+</resources>

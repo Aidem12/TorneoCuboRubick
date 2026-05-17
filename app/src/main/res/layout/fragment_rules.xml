@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp"
+    android:background="@drawable/section_background"
+    tools:context=".RulesFragment">
+
+    <TextView
+        android:id="@+id/rules_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="REGLAS DEL TORNEO"
+        style="@style/SectionTitleStyle"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginTop="20dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/rules_title">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="• Cada competidor tiene 15 segundos de inspección antes de comenzar."
+            android:textColor="@color/dark_grey"
+            android:padding="10dp"
+            android:background="@drawable/list_item_divider" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="• El tiempo máximo permitido es de 10 minutos por intento."
+            android:textColor="@color/dark_grey"
+            android:padding="10dp"
+            android:background="@drawable/list_item_divider" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="• Se realizarán 5 intentos, descartando el mejor y el peor tiempo."
+            android:textColor="@color/dark_grey"
+            android:padding="10dp"
+            android:background="@drawable/list_item_divider" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="• Cualquier trampa resultará en descalificación inmediata."
+            android:textColor="@color/dark_grey"
+            android:padding="10dp"
+            android:background="@drawable/list_item_divider" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="• El juez tiene la última palabra en cualquier disputa."
+            android:textColor="@color/dark_grey"
+            android:padding="10dp" />
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

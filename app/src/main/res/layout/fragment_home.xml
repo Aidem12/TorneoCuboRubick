@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp"
+    android:background="@drawable/section_background"
+    tools:context=".HomeFragment">
+
+    <TextView
+        android:id="@+id/welcome_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="BIENVENIDO AL TORNEO DE CUBO RUBIK"
+        style="@style/WelcomeTitleStyle"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@+id/cubo_rubik_gif"
+        android:layout_width="300dp"
+        android:layout_height="300dp"
+        android:layout_marginTop="30dp"
+        android:scaleType="fitCenter"
+        android:background="@drawable/gif_border"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/welcome_title"
+        tools:src="@drawable/cuborubick" />
+
+    <LinearLayout
+        android:id="@+id/social_media_links"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="30dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/cubo_rubik_gif">
+
+        <ImageButton
+            android:id="@+id/btn_facebook"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/ic_facebook"
+            android:background="@android:color/transparent"
+            android:layout_marginEnd="10dp"
+            app:tint="@color/ruby_red"
+            android:contentDescription="Facebook" />
+
+        <ImageButton
+            android:id="@+id/btn_twitter"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/ic_twitter"
+            android:background="@android:color/transparent"
+            android:layout_marginEnd="10dp"
+            app:tint="@color/ruby_red"
+            android:contentDescription="Twitter" />
+
+        <ImageButton
+            android:id="@+id/btn_instagram"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/ic_instagram"
+            android:background="@android:color/transparent"
+            android:layout_marginEnd="10dp"
+            app:tint="@color/ruby_red"
+            android:contentDescription="Instagram" />
+
+        <ImageButton
+            android:id="@+id/btn_youtube"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/ic_youtube"
+            android:background="@android:color/transparent"
+            app:tint="@color/ruby_red"
+            android:contentDescription="YouTube" />
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
